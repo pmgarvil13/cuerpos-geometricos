@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prismas y Pirámides - Por Pedro Manuel García Vilar</title>
+    <style>
+        /* Paleta de colores de naturaleza y diseño limpio */
+        :root {
+            --bg-color: #f1f8e9;       /* Verde claro natural */
+            --slide-bg: #ffffff;       /* Fondo blanco para las diapositivas */
+            --primary-color: #2e7d32;   /* Verde bosque profundo */
+            --accent-color: #e65100;    /* Naranja para destacar elementos clave */
+            --text-dark: #1b5e20;       /* Texto principal muy legible */
+            --text-muted: #4e342e;      /* Color marrón tierra para los créditos */
+        }
+
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            background-color: var(--bg-color); 
+            color: var(--text-dark); 
+            padding: 20px;
+            margin: 0;
+        }
+
+        .slide { 
+            background: var(--slide-bg); 
+            padding: 40px; 
+            border-radius: 20px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06); 
+            margin: 30px auto; 
+            max-width: 850px; 
+            min-height: 500px;
+            position: relative;
+            box-sizing: border-box;
+            padding-bottom: 120px; /* Margen de seguridad estricto para proteger el pie de página */
+        }
+
+        h1 { 
+            color: var(--primary-color); 
+            border-bottom: 3px solid #a5d6a7; 
+            padding-bottom: 10px;
+            margin-top: 0;
+            font-size: 2em;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            margin-top: 15px;
+            font-size: 1.4em;
+        }
+
+        p, li {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .highlight {
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        /* Contenedores para asegurar la correcta proporción de imágenes */
+        .media-container {
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        .media-container img {
+            max-width: 100%;
+            max-height: 250px;
+            height: auto;
+            border-radius: 10px;
+            object-fit: contain;
+        }
+
+        /* Estructura adaptativa de dos columnas */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        /* Contenedor fluido para el vídeo de YouTube */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* Relación de aspecto 16:9 */
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+            margin-top: 15px;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        @media (max-width: 650px) {
+            .grid-2 { grid-template-columns: 1fr; }
+            .slide { padding: 20px; padding-bottom: 140px; }
+        }
+
+        /* PIE DE PÁGINA PERMANENTE: DERECHOS DE AUTORÍA Y LICENCIA */
+        .slide-footer {
+            position: absolute;
+            bottom: 20px;
+            left: 40px;
+            right: 40px;
+            font-size: 0.85em;
+            color: var(--text-muted);
+            border-top: 2px solid #a5d6a7;
+            background-color: #f9fbe7; /* Fondo sutil para dar relevancia legal */
+            border-radius: 8px;
+            padding: 10px 15px;
+            text-align: center;
+            line-height: 1.4;
+            box-sizing: border-box;
+        }
+
+        .slide-footer strong {
+            color: #1b5e20;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="slide">
+        <h1>Geometría en la Naturaleza:<br>Prismas y Pirámides</h1>
+        <p>¡Bienvenidos, exploradores de la ciencia y el entorno! En esta lección interactiva vamos a descubrir cómo las matemáticas dan forma a las estructuras más fascinantes de nuestro planeta.</p>
+        <p style="font-style: italic; color: #555;">Desliza hacia abajo para avanzar por las diapositivas de la clase.</p>
+        
+        <div class="media-container">
+            <img src="http://googleusercontent.com/image_collection/image_retrieval/6597544476456922056_0" alt="Niños exploradores investigando en la naturaleza">
+        </div>
+
+        <div class="slide-footer">
+            <strong>Autoría:</strong> Pedro Manuel García Vilar | 
+            <strong>Licencia:</strong> CC BY-NC-SA (Atribución-NoComercial-CompartirIgual). <br>
+            Se permite compartir y editar este recurso libremente, siempre que se reconozca la autoría original y no se realice un uso comercial.
+        </div>
+    </div>
+
+    <div class="slide">
+        <h1>1. Los Prismas</h1>
+        <p>Un prisma es un cuerpo geométrico caracterizado por tener <span class="highlight">dos bases iguales y paralelas</span>. Sus caras laterales siempre son paralelogramos (rectángulos o cuadrados).</p>
+        
+        <div class="grid-2">
+            <div>
+                <h2>Elementos clave:</h2>
+                <ul>
+                    <li><strong>Bases:</strong> Tiene 2 caras idénticas (una base inferior y otra superior).</li>
+                    <li><strong>Caras laterales:</strong> Son los rectángulos que unen ambas bases.</li>
+                    <li><strong>Aristas y Vértices:</strong> Las líneas de unión y las esquinas del cuerpo.</li>
+                </ul>
+            </div>
+            <div class="media-container">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/2754171284255411242_0" alt="Esquema geométrico tridimensional de un prisma triangular">
+            </div>
+        </div>
+
+        <div class="slide-footer">
+            <strong>Autoría:</strong> Pedro Manuel García Vilar | 
+            <strong>Licencia:</strong> CC BY-NC-SA (Atribución-NoComercial-CompartirIgual)
+        </div>
+    </div>
+
+    <div class="slide">
+        <h1>2. Las Pirámides</h1>
+        <p>A diferencia de los prismas, la pirámide <span class="highlight">solo tiene una base</span> en el suelo. Todas sus caras laterales son triángulos que se unen en un punto común en lo alto.</p>
+        
+        <div class="grid-2">
+            <div>
+                <h2>Elementos clave:</h2>
+                <ul>
+                    <li><strong>Base:</strong> Cuenta únicamente con 1 base poligonal.</li>
+                    <li><strong>Caras laterales:</strong> Siempre tienen forma de triángulo.</li>
+                    <li><strong>Cúspide:</strong> El vértice superior común donde confluyen todas sus caras laterales.</li>
+                </ul>
+            </div>
+            <div class="media-container">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/10066390104928125127_0" alt="Esquema geométrico tridimensional de una pirámide cuadrangular">
+            </div>
+        </div>
+
+        <div class="slide-footer">
+            <strong>Autoría:</strong> Pedro Manuel García Vilar | 
+            <strong>Licencia:</strong> CC BY-NC-SA (Atribución-NoComercial-CompartirIgual)
+        </div>
+    </div>
+
+    <div class="slide">
+        <h1>3. ¡Hora del Vídeo Didáctico!</h1>
+        <p>Vamos a repasar los conceptos clave de forma dinámica. Fíjate muy bien en cómo se construyen los cuerpos, dónde se sitúan las aristas y cómo identificamos las bases en tres dimensiones.</p>
+        
+        <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/9q-X5xK6jyA" allowfullscreen></iframe>
+        </div>
+
+        <div class="slide-footer">
+            <strong>Autoría:</strong> Pedro Manuel García Vilar | 
+            <strong>Licencia:</strong> CC BY-NC-SA (Atribución-NoComercial-CompartirIgual)
+        </div>
+    </div>
+
+</body>
+</html>
